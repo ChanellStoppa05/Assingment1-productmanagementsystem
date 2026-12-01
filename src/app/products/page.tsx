@@ -1,4 +1,3 @@
-
 "use client";
 
 import Link from "next/link";
@@ -65,6 +64,15 @@ export default function ProductsPage() {
                     <p className="mt-3 text-gray-600">
                         Browse our collection of laptops and find the right one for you.
                     </p>
+
+                    <div className="mt-6">
+                        <Link
+                            href="/add"
+                            className="inline-block rounded-lg bg-blue-600 px-6 py-3 font-semibold text-white hover:bg-blue-700"
+                        >
+                            Add Product
+                        </Link>
+                    </div>
                 </div>
 
                 {loading && (

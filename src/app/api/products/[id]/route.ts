@@ -23,7 +23,6 @@ export async function GET(
     }
 }
 
-// PATCH: Update an existing product
 export async function PATCH(
     request: Request,
     { params }: { params: Promise<{ id: string }> }

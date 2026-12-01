@@ -2,6 +2,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 
 export default function AddProductPage() {
     const [brand, setBrand] = useState("");
@@ -51,11 +52,14 @@ export default function AddProductPage() {
 
     return (
         <main className="min-h-screen bg-gray-50 px-6 py-12">
-            <div className="mx-auto max-w-xl rounded-xl bg-white p-8 shadow-sm">
-                <h1 className="mb-6 text-3xl font-bold text-gray-900">
-                    Add a Laptop
-                </h1>
+           <div className="mx-auto max-w-xl rounded-xl bg-white p-8 shadow-sm">
+                <Link href="/products" className="mb-6 inline-block rounded-lg bg-gray-200 px-5 py-2 font-semibold text-gray-800 hover:bg-gray-300">
+                    Back to Products
+                </Link>
 
+                    <h1 className="mb-6 text-3xl font-bold text-gray-900">
+                        Add a Laptop
+                    </h1>
                 <form onSubmit={handleSubmit} className="space-y-5">
 
                     {message && (
@@ -75,13 +79,8 @@ export default function AddProductPage() {
                             Brand
                         </label>
 
-                        <select
-                            id="brand"
-                            value={brand}
-                            onChange={(e) => setBrand(e.target.value)}
-                            className="w-full rounded-lg border border-gray-300 bg-white p-3 text-gray-900"
-                            required
-                        >
+                        <select id="brand" value={brand} onChange={(e) => setBrand(e.target.value)}
+                         className="w-full rounded-lg border border-gray-300 bg-white p-3 text-gray-900" required>
                             <option value="">Select a brand</option>
                             <option value="Dell">Dell</option>
                             <option value="Lenovo">Lenovo</option>
@@ -95,7 +94,7 @@ export default function AddProductPage() {
                         </label>
 
                         <input
-                            id="model"
+                            id="model" 
                             type="text"
                             value={model}
                             onChange={(e) => setModel(e.target.value)}
