@@ -2,7 +2,6 @@
 import { NextResponse } from "next/server";
 import pb from "@/lib/pocketbase";
 
-// GET: Retrieve one product using its ID
 export async function GET(
     request: Request,
     { params }: { params: Promise<{ id: string }> }

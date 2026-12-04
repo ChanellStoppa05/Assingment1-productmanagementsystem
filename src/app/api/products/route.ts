@@ -27,7 +27,6 @@ export async function GET(request: Request) {
     }
 }
 
-// POST: Add a new product
 export async function POST(request: Request) {
     try {
         const body = await request.json();
